@@ -8,7 +8,11 @@ hotel sites, built with [Headless UI](https://headlessui.com) and
 **Copy-paste resource** (like shadcn/ui): drop the files into your project,
 adapt freely — this is not an npm package.
 
-<!-- TODO: add a screenshot or short GIF of the picker in action -->
+![Search bar: Where / When / Who / Search](docs/screenshots/search-bar.png)
+
+![Month picker: 12 quick-pick months with paging](docs/screenshots/month-picker.png)
+
+![Day picker: dual-month range selection](docs/screenshots/day-picker.png)
 
 ## What's included
 
