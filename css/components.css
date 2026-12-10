@@ -1,0 +1,11 @@
+/* Tailwind component classes used by the search UI.
+   Requires @tailwindcss or the Tailwind directives (@tailwind components) to
+   already be in your stylesheet — @apply needs the Tailwind compiler. */
+
+.accessiblebutton {
+  @apply rounded-xl border-2 border-sky-100 bg-sky-500 px-4 py-2.5 text-xl font-medium text-white duration-200 hover:bg-sky-400 hover:ring-2 hover:ring-sky-500/75 focus:outline-none focus:ring-2 focus:ring-indigo-600;
+}
+
+.accessiblelink {
+  @apply underline hover:text-indigo-800 hover:decoration-double hover:underline-offset-2 focus:text-indigo-800 focus:decoration-double focus:underline-offset-2;
+}
